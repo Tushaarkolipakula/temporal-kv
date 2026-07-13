@@ -1,0 +1,11 @@
+build/
+*.o
+*.a
+tkv_data/
+bench_data/
+test_data_*/
+dbg_data*/
+rss_data*/
+abl_*/
+*.tkv
+wal.log
